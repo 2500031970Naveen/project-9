@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://2500031970Naveen.github.io/project9",
+  "homepage": "https://2500031970Naveen.github.io/project-9",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
